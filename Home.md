@@ -15,7 +15,7 @@ To get to Lyithdonea, talk with someone on Azura’s Coast (such as in Sadrith M
 
 ***
 
-### [Installation](wiki/installation)
+### [Setup](wiki/installation)
 
 ***
 
