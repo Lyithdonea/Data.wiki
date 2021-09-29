@@ -1,6 +1,9 @@
-![Lyithdonea Logo_v3_800](https://user-images.githubusercontent.com/47513579/135182667-257445ef-71c0-4968-8675-f1c330b110f1.png)
+<p align="center"><img width="800" src="https://user-images.githubusercontent.com/47513579/135182667-257445ef-71c0-4968-8675-f1c330b110f1.png"></p>
 
-### by Melchior Dahrk
+<p align="center"><a href="https://www.nexusmods.com/morrowind/mods/43749">Alpha 0.1.4 available on Nexus</a>
+
+<p align="center">by Melchior Dahrk</p>
+
 
 ***
 
@@ -27,34 +30,6 @@ Morrowind - Tribunal - Bloodmoon - [OAAB_Data](https://www.nexusmods.com/morrowi
 [Better Waterfalls](https://www.nexusmods.com/morrowind/mods/45424)
 
 [Arukinn’s Better Books](https://www.nexusmods.com/morrowind/mods/43100) + [MD Book Replacer](https://www.nexusmods.com/morrowind/mods/45626)
-
-### Installation
-#### Manual Installation
-1. Unzip the archive.
-1. Extract the contents of “MD_Azurian Isles.7z” into the Morrowind directory.
-1. If you use MGE XE install “MD_Azurian Isles_Coral.zip” and “MD_Azurian Isles_Grass.zip” in the same manner.
-1. Activate “MD_Azurian Isles.esm” with the Morrowind Launcher, Wrye Mash or another Mod Manager.
-1. If you use MGE XE, make sure to select “MD_Azurian Isles_Coral.esp” and “MD_Azurian Isles_Grass.esp” in addition to “MD_Azurian Isles.esm” when generating distant land.
-
-#### Mash Installation
-1. Unzip the archive.
-1. Move “MD_Azurian Isles” folder into the Installers folder.
-1. If you use MGE XE install “MD_Azurian Isles_Coral.zip” and “MD_Azurian Isles_Grass.zip” in the same manner.
-1. Activate “MD_Azurian Isles.esm” in Wrye Mash.
-1. If you use MGE XE, make sure to select “MD_Azurian Isles_Coral.esp” and “MD_Azurian Isles_Grass.esp” in addition to “MD_Azurian Isles.esm” when generating distant land.
-
-### Incompatibility
-Mash may note some overlap if you’re using either NoM or Animated Morrowind as I have included resources from both mods.
-
-RR Mod Series – Better Ships and Boats currently causes some visual issues with Lyithdonea (especially in New Argonia) due to the new model shapes.
-
-Currently compatible with Tamriel Rebuilt.
-
-### Load Order
-Should be loaded before Necessities of Morrowind (NoM) and Animated Morrowind.
-
-### Known Issues
-It’s in alpha… please report any bugs you find. Missing features are not bugs.
 
 ***
 
