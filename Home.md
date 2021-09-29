@@ -15,21 +15,7 @@ To get to Lyithdonea, talk with someone on Azura’s Coast (such as in Sadrith M
 
 ***
 
-### Requirements
-Morrowind - Tribunal - Bloodmoon - [OAAB_Data](https://www.nexusmods.com/morrowind/mods/49042)
-
-### Recommended Mods
-[MGE XE](https://www.nexusmods.com/morrowind/mods/26348/)
-
-[Project Atlas](https://www.nexusmods.com/morrowind/mods/45399) + [AtlAd](https://github.com/revenorror/AtlAd)
-
-[Robert's Bodies](https://www.nexusmods.com/morrowind/mods/43138) or [Better Bodies](https://www.nexusmods.com/morrowind/mods/3880)
-
-[Better Clothes](https://www.nexusmods.com/morrowind/mods/42262) ([Vol 1](https://www.nexusmods.com/morrowind/mods/36406),[Plus](http://download.fliggerty.com/download-21-804)), [Robes](https://www.nexusmods.com/morrowind/mods/42773), [Armor](https://www.nexusmods.com/morrowind/mods/42509)
-
-[Better Waterfalls](https://www.nexusmods.com/morrowind/mods/45424)
-
-[Arukinn’s Better Books](https://www.nexusmods.com/morrowind/mods/43100) + [MD Book Replacer](https://www.nexusmods.com/morrowind/mods/45626)
+### [Installation](wiki/installation)
 
 ***
 
