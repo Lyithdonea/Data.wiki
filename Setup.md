@@ -6,7 +6,7 @@ To get to Lyithdonea, talk with someone on Azura’s Coast (such as in Sadrith M
 
 ### Recommended Mods
 * **[Morrowind Optimization Project](https://www.nexusmods.com/morrowind/mods/45384)** - It is highly recommended that you install MOP to improve performance with this mod.
-* **[Project Atlas](https://www.nexusmods.com/morrowind/mods/45399) - It is highly recommended that you use Project Atlas. This will significantly improve performance in the main city in particular.
+* **[Project Atlas](https://www.nexusmods.com/morrowind/mods/45399)** - It is highly recommended that you use Project Atlas. This will significantly improve performance in the main city in particular.
 * **[Better Waterfalls](https://www.nexusmods.com/morrowind/mods/45424)** - This mod includes custom waterfalls which are designed to match this replacer.
 * **[Arukinn’s Better Books](https://www.nexusmods.com/morrowind/mods/43100) + [MD Book Replacer](https://www.nexusmods.com/morrowind/mods/45626)** - Using these replacers will make the vanilla books match the quality of book models in Lyithdonea.
 
