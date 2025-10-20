@@ -1,6 +1,6 @@
 <p align="center"><img width="800" src="https://user-images.githubusercontent.com/47513579/135182667-257445ef-71c0-4968-8675-f1c330b110f1.png"></p>
 
-<p align="center"><a href="https://www.nexusmods.com/morrowind/mods/43749">Alpha 0.1.4 available on Nexus</a>
+<p align="center"><a href="https://www.nexusmods.com/morrowind/mods/43749">Alpha 0.3.1 available on Nexus</a>
 
 <p align="center">by Melchior Dahrk</p>
 
